@@ -1,11 +1,11 @@
-# moeru-ai/tap
+# yudanmao123/tap
 Unofficial Homebrew tap for AIRI
 
 ## How to use
 
 ```bash
 # Add the tap
-brew tap moeru-ai/tap
+brew tap yudanmao123/tap
 
 # Install AIRI
 brew install --cask airi
